@@ -35,7 +35,7 @@ export default function Home() {
           ones to develop my skills.
         </p>
 
-        {/* Project Menu */}
+        {/* ------------------------------- Project Menu ------------------------------- */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Junkanoo Project */}
           <div className="rounded-2xl bg-[#1f2a36] p-6">
@@ -76,23 +76,20 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Restaurant Site */}
+          {/* Woodland Conservation Site */}
           <div className="rounded-2xl bg-[#1f2a36] p-6">
             <h3 className="text-2xl font-bold mb-2 text-white">
-              Fictional Restaurant
+              Woodland&apos;s Conservation
             </h3>
 
             <p className="text-gray-300 mb-4">
-              Website which advertises a fake restaurant and features a menu.
+              Website which advertises the Woodland&apos;s conservation within
+              St Margeret&apos;s Bay in Nova Scotia.
             </p>
-
-            <strong className="text-orange-400">
-              - Parts still in development
-            </strong>
 
             <div className="flex flex-wrap items-center gap-2 mb-4">
               <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
-                Next.Js
+                React & Vite
               </span>
               <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
                 Tailwind CSS
@@ -101,7 +98,7 @@ export default function Home() {
 
             <div className="flex flex-col sm:flex-row gap-3">
               <a
-                href="https://fictional-restaurant-site.vercel.app/"
+                href="https://software-engineering-project-2026-tau.vercel.app/"
                 target="_blank"
                 className="text-center border border-gray-400 rounded-lg px-4 py-2 font-semibold text-sm hover:bg-gray-700 transition"
               >
@@ -109,7 +106,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://github.com/Haruni26/fictional-restaurant-site"
+                href="https://github.com/Haruni26/software-engineering-project-2026"
                 target="_blank"
                 className="text-center border border-sky-600 rounded-lg px-4 py-2 font-semibold text-sm hover:bg-sky-900 transition"
               >
@@ -118,20 +115,81 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Airline Project */}
-          <div className="rounded-xl bg-[#1f2a36] p-6 flex flex-col">
-            <h3 className="text-xl font-semibold mb-2">
-              Fictional Airline Site
+          {/* Nasa SpaceApps Site */}
+          <div className="rounded-2xl bg-[#1f2a36] p-6">
+            <h3 className="text-2xl font-bold mb-2 text-white">
+              NASA SpaceApps Challenge Site
             </h3>
 
-            <p>
-              Fictional site for the fictional airline which allows you to book,
-              review, and track flights.
+            <p className="text-gray-300 mb-4">
+              Site which was built for the NASA SpaceApps Challenge which allows
+              to view data and pictures from SphereX with given coordinates
+              users
             </p>
 
-            <strong className="text-red-400 mt-12">
-              - In Heavy Development
+            <strong className="text-amber-400">
+              {" "}
+              - Still a work in progress
             </strong>
+
+            <div className="flex flex-wrap items-center gap-2 mb-4">
+              <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
+                React & Vite
+              </span>
+              <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
+                Tailwind CSS
+              </span>
+              <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
+                FastAPI
+              </span>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://nasa-space-apps-challenge-2026.vercel.app/"
+                target="_blank"
+                className="text-center border border-gray-400 rounded-lg px-4 py-2 font-semibold text-sm hover:bg-gray-700 transition"
+              >
+                Visit Website
+              </a>
+
+              <a
+                href="https://github.com/Haruni26/nasa-space-apps-challenge-2026"
+                target="_blank"
+                className="text-center border border-sky-600 rounded-lg px-4 py-2 font-semibold text-sm hover:bg-sky-900 transition"
+              >
+                View GitHub
+              </a>
+            </div>
+          </div>
+
+          {/* Maze Duel */}
+          <div className="rounded-2xl bg-[#1f2a36] p-6">
+            <h3 className="text-2xl font-bold mb-2 text-white">Maze Duel</h3>
+
+            <p className="text-gray-300 mb-4">
+              Game where two players duel within a series of maps on a shared
+              keyboard.
+            </p>
+
+            <div className="flex flex-wrap items-center gap-2 mb-4">
+              <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
+                Unity
+              </span>
+              <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
+                C#
+              </span>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-3">
+              <a
+                href="https://github.com/Mxxde-e/Maze_Duel"
+                target="_blank"
+                className="text-center border border-sky-600 rounded-lg px-4 py-2 font-semibold text-sm hover:bg-sky-900 transition"
+              >
+                View GitHub
+              </a>
+            </div>
           </div>
         </div>
       </section>
