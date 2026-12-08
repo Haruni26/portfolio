@@ -195,14 +195,13 @@ export default function Home() {
       </section>
 
       {/* Contact */}
-      <section id="contact" className="py-24 px-6 max-w-4xl mx-auto">
+      {/* <section id="contact" className="py-24 px-6 max-w-4xl mx-auto">
         <h2 className="text-4xl font-bold mb-6">Contact</h2>
         <p className="leading-relaxed p-2 mb-8 text-(--color-fg-muted)">
           Let&apos;s connect!
         </p>
 
         <div className="flex flex-col sm:flex-row gap-6">
-          {/* LinkedIn  */}
           <a
             href="https://www.linkedin.com/in/aaron-ns"
             target="_blank"
@@ -227,7 +226,6 @@ export default function Home() {
             </p>
           </a>
 
-          {/* GitHub */}
           <a
             href="https://github.com/Haruni26"
             target="_blank"
@@ -253,7 +251,7 @@ export default function Home() {
             </p>
           </a>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }
