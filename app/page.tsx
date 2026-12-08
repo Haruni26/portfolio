@@ -252,29 +252,6 @@ export default function Home() {
               Check out my repositories and projects.
             </p>
           </a>
-
-          {/* Email */}
-          <a
-            href="mailto:aaron.seymour995@gmail.com"
-            className="
-        flex-1
-        rounded-2xl 
-        p-6 
-        bg-green-800
-        border 
-        border-(--color-border)
-        transition-all
-        hover:border-(--color-primary)
-        cursor-pointer
-      "
-          >
-            <div className="flex items-center gap-3 mb-2">
-              <h3 className="text-2xl font-bold text-(--color-fg)">Email</h3>
-            </div>
-            <p className="text-(--color-fg-muted)">
-              Send me a message anytime.
-            </p>
-          </a>
         </div>
       </section>
     </main>
