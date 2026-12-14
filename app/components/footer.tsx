@@ -1,9 +1,8 @@
 export default function Footer() {
   return (
-    <footer className="p-6 text-center bg-[#0f161d]">
-      <p>
-        &copy; 2026 Aaron Seymour - <strong>Portfolio Version 1.0</strong>
-      </p>
+    <footer>
+      <small>© 2026 Aaron Seymour</small>
+      <a href="#top">Back to top ↑</a>
     </footer>
   );
 }

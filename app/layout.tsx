@@ -5,7 +5,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Aaron Seymour | Portfolio",
-  description: "Powered by Next.js and Tailwind CSS",
+  description: "Selected software projects, web applications and games.",
 };
 
 export default function RootLayout({
