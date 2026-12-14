@@ -127,11 +127,6 @@ export default function Home() {
               users
             </p>
 
-            <strong className="text-amber-400">
-              {" "}
-              - Still a work in progress
-            </strong>
-
             <div className="flex flex-wrap items-center gap-2 mb-4">
               <span className="text-xs font-medium bg-gray-700 text-gray-200 px-3 py-1 rounded-full">
                 React & Vite
