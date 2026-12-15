@@ -20,7 +20,7 @@ const projects = [
     image: "iris",
     description:
       "A site where you're able to enter sky coordinates to compare SPHEREx observations across time.",
-    stack: ["React", "Vite", "Tailwind CSS", "FastAPI"],
+    stack: ["React", "Vite", "Python", "FastAPI"],
     demo: "https://nasa-space-apps-challenge-2026.vercel.app/",
     source: "https://github.com/Haruni26/nasa-space-apps-challenge-2026",
   },
@@ -95,9 +95,7 @@ export default function Home() {
           <h1 id="hero-name">
             Aaron Seymour<b>.</b>
           </h1>
-          <p>
-            CS Student <span>·</span> Software Developer
-          </p>
+          <p>CS Student - Software Developer</p>
           <a className="glass" href="#projects">
             View projects <span aria-hidden="true">↓</span>
           </a>

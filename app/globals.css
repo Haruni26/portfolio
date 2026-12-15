@@ -20,7 +20,7 @@
   --white: #f5f5f5;
   --muted: #bfc9d5;
   --ice: #7dd3fc;
-  --mint: #5eead4;
+  --pink: #f5307b;
   --line: #ffffff21;
   --heading: "Boldonse", sans-serif;
 }
@@ -60,7 +60,7 @@ small {
 }
 b,
 .hero p span {
-  color: var(--mint);
+  color: var(--pink);
   font-weight: inherit;
 }
 a {
@@ -116,7 +116,9 @@ footer {
   display: grid;
   grid-template-columns: 0fr;
   opacity: 0;
-  transition: grid-template-columns 420ms ease-in-out, opacity 300ms ease;
+  transition:
+    grid-template-columns 420ms ease-in-out,
+    opacity 300ms ease;
 }
 .brand span > span {
   overflow: hidden;
